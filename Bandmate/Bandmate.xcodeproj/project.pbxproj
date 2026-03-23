@@ -1,0 +1,312 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00100010000000000000001 /* BandmateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000001 /* BandmateApp.swift */; };
+		A00100010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000002 /* ContentView.swift */; };
+		A00100010000000000000003 /* AccompanimentStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000003 /* AccompanimentStyle.swift */; };
+		A00100010000000000000004 /* LiveMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000004 /* LiveMetrics.swift */; };
+		A0010001000000000000000C /* FrozenModality.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020001000000000000000E /* FrozenModality.swift */; };
+		A0010001000000000000000D /* SongStructure.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020001000000000000000F /* SongStructure.swift */; };
+		A00100010000000000000005 /* JamSessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000005 /* JamSessionViewModel.swift */; };
+		A00100010000000000000006 /* BandmateAudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000006 /* BandmateAudioEngine.swift */; };
+		A00100010000000000000007 /* PitchDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000007 /* PitchDetector.swift */; };
+		A00100010000000000000008 /* TransportClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000008 /* TransportClock.swift */; };
+		A00100010000000000000009 /* AccompanimentEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200010000000000000009 /* AccompanimentEngine.swift */; };
+		A0010001000000000000000A /* SimpleSynth.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020001000000000000000A /* SimpleSynth.swift */; };
+		A0010001000000000000000B /* DebugView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020001000000000000000D /* DebugView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00200010000000000000001 /* BandmateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BandmateApp.swift; sourceTree = "<group>"; };
+		A00200010000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A00200010000000000000003 /* AccompanimentStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccompanimentStyle.swift; sourceTree = "<group>"; };
+		A00200010000000000000004 /* LiveMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveMetrics.swift; sourceTree = "<group>"; };
+		A0020001000000000000000E /* FrozenModality.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrozenModality.swift; sourceTree = "<group>"; };
+		A0020001000000000000000F /* SongStructure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongStructure.swift; sourceTree = "<group>"; };
+		A00200010000000000000005 /* JamSessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JamSessionViewModel.swift; sourceTree = "<group>"; };
+		A00200010000000000000006 /* BandmateAudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BandmateAudioEngine.swift; sourceTree = "<group>"; };
+		A00200010000000000000007 /* PitchDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitchDetector.swift; sourceTree = "<group>"; };
+		A00200010000000000000008 /* TransportClock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportClock.swift; sourceTree = "<group>"; };
+		A00200010000000000000009 /* AccompanimentEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccompanimentEngine.swift; sourceTree = "<group>"; };
+		A0020001000000000000000A /* SimpleSynth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleSynth.swift; sourceTree = "<group>"; };
+		A0020001000000000000000B /* Resources/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Resources/Info.plist; sourceTree = "<group>"; };
+		A0020001000000000000000C /* Bandmate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bandmate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0020001000000000000000D /* DebugView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00300010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00400010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00400010000000000000002 /* Bandmate */,
+				A00400010000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00400010000000000000002 /* Bandmate */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000001 /* BandmateApp.swift */,
+				A00200010000000000000002 /* ContentView.swift */,
+				A0020001000000000000000D /* DebugView.swift */,
+				A00400010000000000000004 /* Audio */,
+				A00400010000000000000005 /* Engine */,
+				A00400010000000000000006 /* Models */,
+				A00400010000000000000007 /* Resources */,
+			);
+			path = Bandmate;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A0020001000000000000000C /* Bandmate.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000004 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000006 /* BandmateAudioEngine.swift */,
+				A00200010000000000000007 /* PitchDetector.swift */,
+				A0020001000000000000000A /* SimpleSynth.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000005 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000005 /* JamSessionViewModel.swift */,
+				A00200010000000000000008 /* TransportClock.swift */,
+				A00200010000000000000009 /* AccompanimentEngine.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000006 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00200010000000000000003 /* AccompanimentStyle.swift */,
+				A00200010000000000000004 /* LiveMetrics.swift */,
+				A0020001000000000000000E /* FrozenModality.swift */,
+				A0020001000000000000000F /* SongStructure.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A00400010000000000000007 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A0020001000000000000000B /* Resources/Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00500010000000000000001 /* Bandmate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00800010000000000000001 /* Build configuration list for PBXNativeTarget "Bandmate" */;
+			buildPhases = (
+				A00600010000000000000001 /* Sources */,
+				A00300010000000000000001 /* Frameworks */,
+				A00600010000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Bandmate;
+			productName = Bandmate;
+			productReference = A0020001000000000000000C /* Bandmate.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00700010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					A00500010000000000000001 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = A00800010000000000000002 /* Build configuration list for PBXProject "Bandmate" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00400010000000000000001;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A00400010000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00500010000000000000001 /* Bandmate */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00600010000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00600010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100010000000000000009 /* AccompanimentEngine.swift in Sources */,
+				A00100010000000000000006 /* BandmateAudioEngine.swift in Sources */,
+				A00100010000000000000001 /* BandmateApp.swift in Sources */,
+				A00100010000000000000002 /* ContentView.swift in Sources */,
+				A0010001000000000000000B /* DebugView.swift in Sources */,
+				A00100010000000000000005 /* JamSessionViewModel.swift in Sources */,
+				A00100010000000000000003 /* AccompanimentStyle.swift in Sources */,
+				A00100010000000000000004 /* LiveMetrics.swift in Sources */,
+				A0010001000000000000000C /* FrozenModality.swift in Sources */,
+				A0010001000000000000000D /* SongStructure.swift in Sources */,
+				A00100010000000000000007 /* PitchDetector.swift in Sources */,
+				A0010001000000000000000A /* SimpleSynth.swift in Sources */,
+				A00100010000000000000008 /* TransportClock.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00900010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 32VWCN9EY6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Bandmate/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.enw.Bandmate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00900010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 32VWCN9EY6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Bandmate/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.enw.Bandmate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A00900010000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+			};
+			name = Debug;
+		};
+		A00900010000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00800010000000000000001 /* Build configuration list for PBXNativeTarget "Bandmate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00900010000000000000001 /* Debug */,
+				A00900010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00800010000000000000002 /* Build configuration list for PBXProject "Bandmate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00900010000000000000003 /* Debug */,
+				A00900010000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00700010000000000000001 /* Project object */;
+}
