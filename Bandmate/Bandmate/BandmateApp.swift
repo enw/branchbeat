@@ -1,13 +1,14 @@
 import SwiftUI
 
 @main
-struct BandmateApp: App {
+struct BranchbeatApp: App {
     @StateObject private var session = JamSessionViewModel()
 
     var body: some Scene {
         WindowGroup {
             ContentView()
                 .environmentObject(session)
+                .preferredColorScheme(.dark)
         }
     }
 }

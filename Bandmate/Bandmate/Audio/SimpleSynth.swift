@@ -2,6 +2,18 @@ import AVFoundation
 import Foundation
 
 enum SimpleSynth {
+    static func makeLead(frequency: Double, duration: Double, sampleRate: Double) -> AVAudioPCMBuffer {
+        makeMonoBuffer(sampleRate: sampleRate, duration: duration) { time in
+            let attack = min(1.0, time * 16.0)
+            let release = exp(-time * 3.2)
+            let vibrato = 1 + 0.004 * sin(2 * .pi * 5.4 * time)
+            let fundamental = sin(2 * .pi * frequency * vibrato * time)
+            let overtone = 0.24 * sin(2 * .pi * frequency * 2.0 * time)
+            let air = 0.08 * sin(2 * .pi * frequency * 3.0 * time)
+            return (fundamental + overtone + air) * attack * release * 0.72
+        }
+    }
+
     static func makeKick(sampleRate: Double) -> AVAudioPCMBuffer {
         makeMonoBuffer(sampleRate: sampleRate, duration: 0.12) { time in
             let pitch = 120.0 * exp(-time * 16)
